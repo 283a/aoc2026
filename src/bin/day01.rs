@@ -39,11 +39,10 @@ fn main() -> anyhow::Result<()> {
         println!("Top ID: {}, Count: {}", id, count);
         multiplier *= **id;
     }
+    println!("Multiplier to top 3: {}", multiplier);
 
     counter = 0;
     multiplier = 1;
-
-    println!("Multiplier: {}", multiplier);
 
     for (id, count) in sorted_ids_count.iter().rev() {
         if counter >= 3 {
@@ -55,6 +54,6 @@ fn main() -> anyhow::Result<()> {
         multiplier *= **id;
     }
 
-    println!("Multiplier: {}", multiplier);
+    println!("Multiplier to bottom 3: {}", multiplier);
     Ok(())
 }
